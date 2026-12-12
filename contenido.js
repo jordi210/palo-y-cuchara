@@ -415,9 +415,9 @@ window.PYC_CONTENT = {
     },
     {
       "id": "2026-12",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-16",
       "titulo": "Torneo de diciembre",
-      "hora": "",
+      "hora": "09:00",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
       "estado": "Próximamente",
       "descripcion": "Próxima jornada de Palo y Cuchara. La convocatoria se publicará cuando esté confirmada.",
