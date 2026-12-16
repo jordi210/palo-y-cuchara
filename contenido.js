@@ -1741,5 +1741,98 @@ window.PYC_CONTENT = {
         5
       ]
     ]
-  }
+  },
+  "galeriaDiciembre2026": [
+    {
+      "titulo": "1.º clasificado Hándicap",
+      "descripcion": "José Ángel Rubio Barrasa · 41 puntos",
+      "categoria": "Premiados",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-01.webp",
+      "destacado": true
+    },
+    {
+      "titulo": "1.º clasificado Scratch",
+      "descripcion": "Miguel Ángel Jiménez Calavia · 31 puntos",
+      "categoria": "Premiados",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-02.webp",
+      "destacado": true
+    },
+    {
+      "titulo": "2.º clasificado Hándicap",
+      "descripcion": "Eliseo Páramo Tajadura · 37 puntos",
+      "categoria": "Premiados",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-03.webp",
+      "destacado": true
+    },
+    {
+      "titulo": "Premio especial al mejor atuendo navideño",
+      "descripcion": "Reconocimiento al mejor atuendo navideño del torneo.",
+      "categoria": "Premiados",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-04.webp",
+      "destacado": true
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-05.webp",
+      "destacado": false
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-06.webp",
+      "destacado": false
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-07.webp",
+      "destacado": false
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-08.webp",
+      "destacado": false
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-09.webp",
+      "destacado": false
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-10.webp",
+      "destacado": false
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-11.webp",
+      "destacado": false
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-12.webp",
+      "destacado": false
+    },
+    {
+      "titulo": "Premiados en el sorteo",
+      "descripcion": "Entrega de regalos del Torneo de Navidad.",
+      "categoria": "Sorteo",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-13.webp",
+      "destacado": false
+    }
+  ]
 };
