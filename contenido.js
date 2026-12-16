@@ -23,6 +23,15 @@ window.PYC_CONTENT = {
       "descripcion": "Clasificaciones oficiales Scratch y Hándicap del torneo de noviembre.",
       "pagina": "resultados-noviembre-2026.html",
       "clave": "resultadosNoviembre"
+    },
+    {
+      "id": "2026-12",
+      "fecha": "2026-12-16",
+      "temporada": "2026–2027",
+      "titulo": "Torneo de Navidad · diciembre",
+      "descripcion": "Clasificaciones oficiales Scratch y Hándicap del Torneo de Navidad del 16 de diciembre de 2026.",
+      "pagina": "resultados-diciembre-2026.html",
+      "clave": "resultadosDiciembre"
     }
   ],
   "resultadosNoviembre": {
@@ -416,11 +425,11 @@ window.PYC_CONTENT = {
     {
       "id": "2026-12",
       "fecha": "2026-12-16",
-      "titulo": "Torneo de diciembre",
+      "titulo": "Torneo de Navidad",
       "hora": "09:00",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
-      "estado": "Próximamente",
-      "descripcion": "Próxima jornada de Palo y Cuchara. La convocatoria se publicará cuando esté confirmada.",
+      "estado": "Celebrado",
+      "descripcion": "Torneo de Navidad celebrado el 16 de diciembre. Clasificaciones disponibles en Resultados.",
       "enlace": ""
     }
   ],
@@ -807,7 +816,24 @@ window.PYC_CONTENT = {
     "MIGUEL OLIVAN PAULES",
     "FERNANDO GONZALVO LIARTE",
     "PATRICIO ANTONIO ARIÑO CHINESTRA",
-    "JAIME ESCANERO ARRUEGO"
+    "JAIME ESCANERO ARRUEGO",
+    "MIGUEL ANGEL JIMENEZ CALAVIA",
+    "ALBERTO GIL RUIZ",
+    "JOSE MANUEL CARRILLO BELLO",
+    "ANTONIO ANDRES MUÑOZ",
+    "JOSE ALFONSO GARCIA GARCIA",
+    "JOSE MARIA TAJADA GASCO",
+    "LUIS METODIO ROBLES SIMON",
+    "MIGUEL ANGEL BALLESTIN DEL CARMEN",
+    "FRANCISCO JAVIER FEIJOO JIMENEZ",
+    "JULIAN MOZOTA DUARTE",
+    "ASTERIO TERRE GOMEZ",
+    "JOSE MANUEL BLAS MOREL",
+    "CRISTIAN ROSELL CHICON",
+    "LUIS CARLOS ASARTA SANCHEZ-FORTUN",
+    "DAVID CHINARRO VADILLO",
+    "GILBERTO BRAVO MARTINEZ",
+    "DANIEL MARTINEZ MUNARRIZ"
   ],
   "puntuaciones": [
     {
@@ -1019,6 +1045,701 @@ window.PYC_CONTENT = {
       "jugador": "JAIME ESCANERO ARRUEGO",
       "scratch": 3,
       "handicap": 14
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "MIGUEL ANGEL JIMENEZ CALAVIA",
+      "scratch": 31,
+      "handicap": 32
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "ALBERTO GIL RUIZ",
+      "scratch": 26,
+      "handicap": 29
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "ANGEL BARRIO JIMENO",
+      "scratch": 19,
+      "handicap": 36
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "DANIEL MOYER",
+      "scratch": 19,
+      "handicap": 28
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "FRANCISCO RUBIO DAMIAN",
+      "scratch": 16,
+      "handicap": 35
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "RAUL SERRANO LAZARO",
+      "scratch": 15,
+      "handicap": 32
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "MANUEL ZORITA LOPEZ",
+      "scratch": 15,
+      "handicap": 31
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JOSE ANGEL RUBIO BARRASA",
+      "scratch": 14,
+      "handicap": 41
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JOSE MANUEL CARRILLO BELLO",
+      "scratch": 14,
+      "handicap": 35
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "ELISEO PARAMO TAJADURA",
+      "scratch": 14,
+      "handicap": 37
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "EDUARDO GIL ROSELLA",
+      "scratch": 14,
+      "handicap": 34
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "MAXIMO INYESTO FERNANDEZ",
+      "scratch": 14,
+      "handicap": 31
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "LUIS ALBERTO PARDAL DOMINGUEZ",
+      "scratch": 13,
+      "handicap": 33
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JUAN CARLOS ETOPA BITATA",
+      "scratch": 13,
+      "handicap": 32
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "ANTONIO ANDRES MUÑOZ",
+      "scratch": 13,
+      "handicap": 29
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "FRANCISCO VALENCIA SERRANO",
+      "scratch": 13,
+      "handicap": 27
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JOSE ALFONSO GARCIA GARCIA",
+      "scratch": 12,
+      "handicap": 31
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JOSE MARIA TAJADA GASCO",
+      "scratch": 11,
+      "handicap": 29
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JORDI GALLEGO IBAÑEZ",
+      "scratch": 11,
+      "handicap": 32
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JOSE TORRES RAMA",
+      "scratch": 11,
+      "handicap": 33
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "LUIS METODIO ROBLES SIMON",
+      "scratch": 11,
+      "handicap": 25
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "DIEGO JESUS POLO CASTILLO",
+      "scratch": 10,
+      "handicap": 32
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "MIGUEL ANGEL BALLESTIN DEL CARMEN",
+      "scratch": 10,
+      "handicap": 35
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JOSE JAVIER GERIQUE ROMEO",
+      "scratch": 10,
+      "handicap": 30
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "FRANCISCO JAVIER FEIJOO JIMENEZ",
+      "scratch": 10,
+      "handicap": 32
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JULIAN MOZOTA DUARTE",
+      "scratch": 10,
+      "handicap": 27
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "PEDRO LUIS GARCIA RAMIREZ",
+      "scratch": 9,
+      "handicap": 31
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "ANTONIO RIPOL MARCIAL",
+      "scratch": 9,
+      "handicap": 35
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "ASTERIO TERRE GOMEZ",
+      "scratch": 9,
+      "handicap": 26
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JOSE MANUEL BLAS MOREL",
+      "scratch": 8,
+      "handicap": 31
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "CRISTIAN ROSELL CHICON",
+      "scratch": 8,
+      "handicap": 22
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "MARIANO DOMEC CASTILLO",
+      "scratch": 8,
+      "handicap": 24
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "ERNESTO CLAR",
+      "scratch": 7,
+      "handicap": 27
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JAVIER JARIOD GALVEZ",
+      "scratch": 7,
+      "handicap": 30
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "RAFAEL PEREZ VERDU",
+      "scratch": 7,
+      "handicap": 28
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "JOSE LUIS AGUAR HERRANDO",
+      "scratch": 7,
+      "handicap": 23
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "LUIS CARLOS ASARTA SANCHEZ-FORTUN",
+      "scratch": 6,
+      "handicap": 27
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "ANGEL MUÑIO JULIAN",
+      "scratch": 6,
+      "handicap": 24
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "FRANCISCO JAVIER PEREZ DELGADO",
+      "scratch": 4,
+      "handicap": 19
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "DAVID CHINARRO VADILLO",
+      "scratch": 3,
+      "handicap": 17
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "GILBERTO BRAVO MARTINEZ",
+      "scratch": 2,
+      "handicap": 18
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "FERNANDO GONZALVO LIARTE",
+      "scratch": 2,
+      "handicap": 20
+    },
+    {
+      "jornada": "2026-12",
+      "jugador": "DANIEL MARTINEZ MUNARRIZ",
+      "scratch": 3,
+      "handicap": 5
     }
-  ]
+  ],
+  "resultadosDiciembre": {
+    "fecha": "2026-12-16",
+    "scratch": [
+      [
+        "1",
+        "MIGUEL ANGEL JIMENEZ CALAVIA",
+        31
+      ],
+      [
+        "2",
+        "ALBERTO GIL RUIZ",
+        26
+      ],
+      [
+        "3",
+        "ANGEL BARRIO JIMENO",
+        19
+      ],
+      [
+        "4",
+        "DANIEL MOYER",
+        19
+      ],
+      [
+        "5",
+        "FRANCISCO RUBIO DAMIAN",
+        16
+      ],
+      [
+        "6",
+        "RAUL SERRANO LAZARO",
+        15
+      ],
+      [
+        "7",
+        "MANUEL ZORITA LOPEZ",
+        15
+      ],
+      [
+        "8",
+        "JOSE ANGEL RUBIO BARRASA",
+        14
+      ],
+      [
+        "9",
+        "JOSE MANUEL CARRILLO BELLO",
+        14
+      ],
+      [
+        "10",
+        "ELISEO PARAMO TAJADURA",
+        14
+      ],
+      [
+        "11",
+        "EDUARDO GIL ROSELLA",
+        14
+      ],
+      [
+        "12",
+        "MAXIMO INYESTO FERNANDEZ",
+        14
+      ],
+      [
+        "13",
+        "LUIS ALBERTO PARDAL DOMINGUEZ",
+        13
+      ],
+      [
+        "14",
+        "JUAN CARLOS ETOPA BITATA",
+        13
+      ],
+      [
+        "15",
+        "ANTONIO ANDRES MUÑOZ",
+        13
+      ],
+      [
+        "16",
+        "FRANCISCO VALENCIA SERRANO",
+        13
+      ],
+      [
+        "17",
+        "JOSE ALFONSO GARCIA GARCIA",
+        12
+      ],
+      [
+        "18",
+        "JOSE MARIA TAJADA GASCO",
+        11
+      ],
+      [
+        "19",
+        "JORDI GALLEGO IBAÑEZ",
+        11
+      ],
+      [
+        "20",
+        "JOSE TORRES RAMA",
+        11
+      ],
+      [
+        "21",
+        "LUIS METODIO ROBLES SIMON",
+        11
+      ],
+      [
+        "22",
+        "DIEGO JESUS POLO CASTILLO",
+        10
+      ],
+      [
+        "23",
+        "MIGUEL ANGEL BALLESTIN DEL CARMEN",
+        10
+      ],
+      [
+        "24",
+        "JOSE JAVIER GERIQUE ROMEO",
+        10
+      ],
+      [
+        "25",
+        "FRANCISCO JAVIER FEIJOO JIMENEZ",
+        10
+      ],
+      [
+        "26",
+        "JULIAN MOZOTA DUARTE",
+        10
+      ],
+      [
+        "27",
+        "PEDRO LUIS GARCIA RAMIREZ",
+        9
+      ],
+      [
+        "28",
+        "ANTONIO RIPOL MARCIAL",
+        9
+      ],
+      [
+        "29",
+        "ASTERIO TERRE GOMEZ",
+        9
+      ],
+      [
+        "30",
+        "JOSE MANUEL BLAS MOREL",
+        8
+      ],
+      [
+        "31",
+        "CRISTIAN ROSELL CHICON",
+        8
+      ],
+      [
+        "32",
+        "MARIANO DOMEC CASTILLO",
+        8
+      ],
+      [
+        "33",
+        "ERNESTO CLAR",
+        7
+      ],
+      [
+        "34",
+        "JAVIER JARIOD GALVEZ",
+        7
+      ],
+      [
+        "35",
+        "RAFAEL PEREZ VERDU",
+        7
+      ],
+      [
+        "36",
+        "JOSE LUIS AGUAR HERRANDO",
+        7
+      ],
+      [
+        "37",
+        "LUIS CARLOS ASARTA SANCHEZ-FORTUN",
+        6
+      ],
+      [
+        "38",
+        "ANGEL MUÑIO JULIAN",
+        6
+      ],
+      [
+        "39",
+        "FRANCISCO JAVIER PEREZ DELGADO",
+        4
+      ],
+      [
+        "40",
+        "DAVID CHINARRO VADILLO",
+        3
+      ],
+      [
+        "41",
+        "GILBERTO BRAVO MARTINEZ",
+        2
+      ],
+      [
+        "42",
+        "FERNANDO GONZALVO LIARTE",
+        2
+      ],
+      [
+        "NE",
+        "DANIEL MARTINEZ MUNARRIZ",
+        3
+      ]
+    ],
+    "handicap": [
+      [
+        "1",
+        "JOSE ANGEL RUBIO BARRASA",
+        41
+      ],
+      [
+        "2",
+        "ELISEO PARAMO TAJADURA",
+        37
+      ],
+      [
+        "3",
+        "ANGEL BARRIO JIMENO",
+        36
+      ],
+      [
+        "4",
+        "FRANCISCO RUBIO DAMIAN",
+        35
+      ],
+      [
+        "5",
+        "MIGUEL ANGEL BALLESTIN DEL CARMEN",
+        35
+      ],
+      [
+        "6",
+        "JOSE MANUEL CARRILLO BELLO",
+        35
+      ],
+      [
+        "7",
+        "ANTONIO RIPOL MARCIAL",
+        35
+      ],
+      [
+        "8",
+        "EDUARDO GIL ROSELLA",
+        34
+      ],
+      [
+        "9",
+        "JOSE TORRES RAMA",
+        33
+      ],
+      [
+        "10",
+        "LUIS ALBERTO PARDAL DOMINGUEZ",
+        33
+      ],
+      [
+        "11",
+        "MIGUEL ANGEL JIMENEZ CALAVIA",
+        32
+      ],
+      [
+        "12",
+        "RAUL SERRANO LAZARO",
+        32
+      ],
+      [
+        "13",
+        "JUAN CARLOS ETOPA BITATA",
+        32
+      ],
+      [
+        "14",
+        "FRANCISCO JAVIER FEIJOO JIMENEZ",
+        32
+      ],
+      [
+        "15",
+        "JORDI GALLEGO IBAÑEZ",
+        32
+      ],
+      [
+        "16",
+        "DIEGO JESUS POLO CASTILLO",
+        32
+      ],
+      [
+        "17",
+        "MAXIMO INYESTO FERNANDEZ",
+        31
+      ],
+      [
+        "18",
+        "MANUEL ZORITA LOPEZ",
+        31
+      ],
+      [
+        "19",
+        "JOSE ALFONSO GARCIA GARCIA",
+        31
+      ],
+      [
+        "20",
+        "JOSE MANUEL BLAS MOREL",
+        31
+      ],
+      [
+        "21",
+        "PEDRO LUIS GARCIA RAMIREZ",
+        31
+      ],
+      [
+        "22",
+        "JOSE JAVIER GERIQUE ROMEO",
+        30
+      ],
+      [
+        "23",
+        "JAVIER JARIOD GALVEZ",
+        30
+      ],
+      [
+        "24",
+        "ALBERTO GIL RUIZ",
+        29
+      ],
+      [
+        "25",
+        "ANTONIO ANDRES MUÑOZ",
+        29
+      ],
+      [
+        "26",
+        "JOSE MARIA TAJADA GASCO",
+        29
+      ],
+      [
+        "27",
+        "DANIEL MOYER",
+        28
+      ],
+      [
+        "28",
+        "RAFAEL PEREZ VERDU",
+        28
+      ],
+      [
+        "29",
+        "FRANCISCO VALENCIA SERRANO",
+        27
+      ],
+      [
+        "30",
+        "JULIAN MOZOTA DUARTE",
+        27
+      ],
+      [
+        "31",
+        "ERNESTO CLAR",
+        27
+      ],
+      [
+        "32",
+        "LUIS CARLOS ASARTA SANCHEZ-FORTUN",
+        27
+      ],
+      [
+        "33",
+        "ASTERIO TERRE GOMEZ",
+        26
+      ],
+      [
+        "34",
+        "LUIS METODIO ROBLES SIMON",
+        25
+      ],
+      [
+        "35",
+        "MARIANO DOMEC CASTILLO",
+        24
+      ],
+      [
+        "36",
+        "ANGEL MUÑIO JULIAN",
+        24
+      ],
+      [
+        "37",
+        "JOSE LUIS AGUAR HERRANDO",
+        23
+      ],
+      [
+        "38",
+        "CRISTIAN ROSELL CHICON",
+        22
+      ],
+      [
+        "39",
+        "FERNANDO GONZALVO LIARTE",
+        20
+      ],
+      [
+        "40",
+        "FRANCISCO JAVIER PEREZ DELGADO",
+        19
+      ],
+      [
+        "41",
+        "GILBERTO BRAVO MARTINEZ",
+        18
+      ],
+      [
+        "42",
+        "DAVID CHINARRO VADILLO",
+        17
+      ],
+      [
+        "NE",
+        "DANIEL MARTINEZ MUNARRIZ",
+        5
+      ]
+    ]
+  }
 };
