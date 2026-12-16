@@ -12,6 +12,11 @@ try{const local=localStorage.getItem('pyc_web_v2');c=local?JSON.parse(local):ori
 // Garantizar que la clasificación publicada sea visible aunque el navegador conserve una edición local antigua.
 if(original.resultadosNoviembre&&!c.resultadosNoviembre)c.resultadosNoviembre=original.resultadosNoviembre;
 if(original.resultadosMensuales?.length)c.resultadosMensuales=original.resultadosMensuales;
+if(original.resultadosDiciembre && document.body.dataset.page!=='editar'){
+  c.resultadosDiciembre=original.resultadosDiciembre;
+  c.participantes=[...new Set([...(c.participantes||[]),...(original.participantes||[])])];
+  c.puntuaciones=[...(c.puntuaciones||[]).filter(p=>p.jornada!=='2026-12'),...(original.puntuaciones||[]).filter(p=>p.jornada==='2026-12')];
+}
 if(original.galeriaNoviembre2026?.length)c.galeriaNoviembre2026=original.galeriaNoviembre2026;
 // Las Curiosidades publicadas desde Canva prevalecen sobre borradores antiguos sin imágenes.
 if(original.curiosidades?.length)c.curiosidades=original.curiosidades;
