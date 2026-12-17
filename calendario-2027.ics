@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Palo y Cuchara//Calendario 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Palo y Cuchara 2027
+BEGIN:VEVENT
+UID:2027-01@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Palo y Cuchara · Torneo de enero
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Palo y Cuchara · Torneo de febrero
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Palo y Cuchara · Torneo de marzo
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Palo y Cuchara · Torneo de abril
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Palo y Cuchara · Torneo de mayo
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Palo y Cuchara · Torneo de junio
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Palo y Cuchara · Gran final · temporada 2026/27
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Palo y Cuchara · Inicio de temporada 2027/28
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Palo y Cuchara · Torneo de noviembre
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12@paloycuchara.es
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Palo y Cuchara · Torneo especial de Navidad
+LOCATION:Campo de Golf Base Aérea de Zaragoza
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+END:VCALENDAR
