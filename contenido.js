@@ -431,6 +431,106 @@ window.PYC_CONTENT = {
       "estado": "Celebrado",
       "descripcion": "Torneo de Navidad celebrado el 16 de diciembre. Clasificaciones disponibles en Resultados.",
       "enlace": ""
+    },
+    {
+      "id": "2027-01",
+      "fecha": "2027-01-13",
+      "titulo": "Torneo de enero",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-02",
+      "fecha": "2027-02-17",
+      "titulo": "Torneo de febrero",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-03",
+      "fecha": "2027-03-17",
+      "titulo": "Torneo de marzo",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-04",
+      "fecha": "2027-04-14",
+      "titulo": "Torneo de abril",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-05",
+      "fecha": "2027-05-05",
+      "titulo": "Torneo de mayo",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-06",
+      "fecha": "2027-06-09",
+      "titulo": "Torneo de junio",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-07",
+      "fecha": "2027-07-07",
+      "titulo": "Gran final · temporada 2026/27",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-10",
+      "fecha": "2027-10-20",
+      "titulo": "Inicio de temporada 2027/28",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-11",
+      "fecha": "2027-11-17",
+      "titulo": "Torneo de noviembre",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
+      "id": "2027-12",
+      "fecha": "2027-12-15",
+      "titulo": "Torneo especial de Navidad",
+      "hora": "",
+      "lugar": "Campo de Golf Base Aérea de Zaragoza",
+      "estado": "Provisional",
+      "descripcion": "La convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
     }
   ],
   "campeonesAnteriores": {
