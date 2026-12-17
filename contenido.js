@@ -444,7 +444,7 @@ window.PYC_CONTENT = {
     },
     {
       "id": "2027-02",
-      "fecha": "2027-02-17",
+      "fecha": "2027-02-24",
       "titulo": "Torneo de febrero",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
@@ -454,7 +454,7 @@ window.PYC_CONTENT = {
     },
     {
       "id": "2027-03",
-      "fecha": "2027-03-17",
+      "fecha": "2027-03-10",
       "titulo": "Torneo de marzo",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
@@ -465,7 +465,7 @@ window.PYC_CONTENT = {
     {
       "id": "2027-04",
       "fecha": "2027-04-14",
-      "titulo": "Torneo de abril",
+      "titulo": "Torneo especial de abril",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
       "estado": "Provisional",
@@ -474,7 +474,7 @@ window.PYC_CONTENT = {
     },
     {
       "id": "2027-05",
-      "fecha": "2027-05-05",
+      "fecha": "2027-05-12",
       "titulo": "Torneo de mayo",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
@@ -484,8 +484,8 @@ window.PYC_CONTENT = {
     },
     {
       "id": "2027-06",
-      "fecha": "2027-06-09",
-      "titulo": "Torneo de junio",
+      "fecha": "2027-06-16",
+      "titulo": "Torneo especial de junio",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
       "estado": "Provisional",
@@ -504,7 +504,7 @@ window.PYC_CONTENT = {
     },
     {
       "id": "2027-10",
-      "fecha": "2027-10-20",
+      "fecha": "2027-10-27",
       "titulo": "Inicio de temporada 2027/28",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
@@ -514,7 +514,7 @@ window.PYC_CONTENT = {
     },
     {
       "id": "2027-11",
-      "fecha": "2027-11-17",
+      "fecha": "2027-11-24",
       "titulo": "Torneo de noviembre",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
@@ -524,7 +524,7 @@ window.PYC_CONTENT = {
     },
     {
       "id": "2027-12",
-      "fecha": "2027-12-15",
+      "fecha": "2027-12-22",
       "titulo": "Torneo especial de Navidad",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
