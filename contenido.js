@@ -1882,13 +1882,6 @@ window.PYC_CONTENT = {
       "titulo": "Premiados en el sorteo",
       "descripcion": "Entrega de regalos del Torneo de Navidad.",
       "categoria": "Sorteo",
-      "imagen": "imagenes/torneo-diciembre-2026/foto-05.webp",
-      "destacado": false
-    },
-    {
-      "titulo": "Premiados en el sorteo",
-      "descripcion": "Entrega de regalos del Torneo de Navidad.",
-      "categoria": "Sorteo",
       "imagen": "imagenes/torneo-diciembre-2026/foto-06.webp",
       "destacado": false
     },
