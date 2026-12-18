@@ -463,9 +463,19 @@ window.PYC_CONTENT = {
       "enlace": ""
     },
     {
+      "id": "2027-04-especial",
+      "fecha": "2027-04-07",
+      "titulo": "Torneo especial de abril",
+      "hora": "",
+      "lugar": "Campo por determinar",
+      "estado": "Provisional",
+      "descripcion": "El campo, la convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
       "id": "2027-04",
       "fecha": "2027-04-14",
-      "titulo": "Torneo especial de abril",
+      "titulo": "Torneo de abril",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
       "estado": "Provisional",
@@ -483,9 +493,19 @@ window.PYC_CONTENT = {
       "enlace": ""
     },
     {
+      "id": "2027-06-especial",
+      "fecha": "2027-06-02",
+      "titulo": "Torneo especial de junio",
+      "hora": "",
+      "lugar": "Campo por determinar",
+      "estado": "Provisional",
+      "descripcion": "El campo, la convocatoria y el horario se publicarán cuando estén confirmados.",
+      "enlace": ""
+    },
+    {
       "id": "2027-06",
       "fecha": "2027-06-16",
-      "titulo": "Torneo especial de junio",
+      "titulo": "Torneo de junio",
       "hora": "",
       "lugar": "Campo de Golf Base Aérea de Zaragoza",
       "estado": "Provisional",

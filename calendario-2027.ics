@@ -49,12 +49,27 @@ TRANSP:TRANSPARENT
 URL:https://paloycuchara.es/calendario.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-04-especial@paloycuchara.es
+DTSTAMP:20261218T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Palo y Cuchara · Torneo especial de abril
+LOCATION:Campo por determinar
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-04@paloycuchara.es
-DTSTAMP:20261217T102148Z
-SEQUENCE:1
+DTSTAMP:20261218T090000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:Palo y Cuchara · Torneo especial de abril
+SUMMARY:Palo y Cuchara · Torneo de abril
 LOCATION:Campo de Golf Base Aérea de Zaragoza
 DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
  ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
@@ -79,12 +94,27 @@ TRANSP:TRANSPARENT
 URL:https://paloycuchara.es/calendario.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-06-especial@paloycuchara.es
+DTSTAMP:20261218T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Palo y Cuchara · Torneo especial de junio
+LOCATION:Campo por determinar
+DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
+ ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
+ nte de publicación. Consulta https://paloycuchara.es/calendario.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://paloycuchara.es/calendario.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-06@paloycuchara.es
-DTSTAMP:20261217T102148Z
-SEQUENCE:1
+DTSTAMP:20261218T090000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-SUMMARY:Palo y Cuchara · Torneo especial de junio
+SUMMARY:Palo y Cuchara · Torneo de junio
 LOCATION:Campo de Golf Base Aérea de Zaragoza
 DESCRIPTION:Calendario provisional\, sujeto a cambios en función de la dis
  ponibilidad del campo y de las condiciones meteorológicas. Horario pendie
