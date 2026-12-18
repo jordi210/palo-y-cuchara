@@ -1872,6 +1872,13 @@ window.PYC_CONTENT = {
       "destacado": true
     },
     {
+      "titulo": "Ganador de la cuchara",
+      "descripcion": "David Chinarro Vadillo",
+      "categoria": "Premiados",
+      "imagen": "imagenes/torneo-diciembre-2026/foto-14.jpeg",
+      "destacado": true
+    },
+    {
       "titulo": "Premiados en el sorteo",
       "descripcion": "Entrega de regalos del Torneo de Navidad.",
       "categoria": "Sorteo",
