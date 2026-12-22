@@ -50,4 +50,26 @@
   <url>
     <loc>https://paloycuchara.es/patrocinadores.html</loc>
   </url>
+  <url>
+    <loc>https://paloycuchara.es/resultados-diciembre-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://paloycuchara.es/torneo-diciembre-2026.html</loc>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://paloycuchara.es/imagenes/torneo-diciembre-2026/foto-14.jpeg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://paloycuchara.es/guia-torneos-golf-zaragoza.html</loc>
+  </url>
 </urlset>
